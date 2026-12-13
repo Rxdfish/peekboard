@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/o1kphogve1holy7qx4fpsz0b)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A small desk info monitor that displays some relevant infos about my pc and more.
+> A small desk info monitor that displays some relevant infos about my pc and more. It can show you the time or display camera or video feeds. The Board is compact and easy to build and can be handsoldered by anyone.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -31,12 +31,12 @@ Welcome to this journal about my display project "Peekboard". Why the name you a
 
 PROJECT
 
-The idea itself is a display or monitor that I can place below my other monitors and have a dashboard of a variety of infos and cool little things. Its powered by usb c and also gets data over this line.
+The idea itself is a display or monitor that I can place below my other monitors and have a dashboard of a variety of infos and cool little things. Its powered by usb c and also gets data over this line.  
 
 TABLE OF CONTENTS
 
 - rough idea, dimensions and layout
-- rough parts
+- rough parts 
 - first feature ideas
 
 - complete parts list and layout
@@ -45,13 +45,13 @@ TABLE OF CONTENTS
 
 IDEAS LAYOUT AND DIMENSIONS
 
-I started with deciding on an idea and settled with a small dashboard for my setup. I drew the Dimensions how i would like them and coincedentaly the dimensions fit nearly perfect with a 4" TFT SCREEN. Then I added some tactiles and a rotary encoder to the side and cooked up a backstand design for the whole thing.
+I started with deciding on an idea and settled with a small dashboard for my setup. I drew the Dimensions how i would like them and coincedentaly the dimensions fit nearly perfect with a 4" TFT SCREEN. Then I added some tactiles and a rotary encoder to the side and cooked up a backstand design for the whole thing. 
 ![IMG_3418](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/e6125c3cd02d369a94374f60451bcee427e10e3cefa6b9e86d19407491f8bbea.jpg)
-Here you can see my notes on this as well as some todo scribbles.
+Here you can see my notes on this as well as some todo scribbles. 
 
 ROUGH PARTS
 
-At this stage I only settled with some barebones parts.
+At this stage I only settled with some barebones parts. 
 The ESP32-S3-WROOM-1-N16R8 as brain because it has decent RAM, which I need for video buffers for the camera feature.
 
 The switches and encoder where also strait forward. I just used what i was familiar with from the earlier projects.
@@ -99,7 +99,7 @@ TABLE OF CONTENTS
 
 EXACT PARTS
 
-First of all I wrote down the exact parts needed. With detailed names and their quantities.
+First of all I wrote down the exact parts needed. With detailed names and their quantities. 
 After that I ended up with a BOM.
 
 BOM
@@ -125,14 +125,14 @@ PRICE
 The price wasnt perfect at first and im still 0.3$ over the budget right now, but I hope that itll work out.
 I pressed the price at some places already and was able to bring it down as much as possible.
 
-HALF LIFE BOM
+HALF LIFE BOM 
 
-Last but not least I imported the parts into my HL project and synced it with the repo.
+Last but not least I imported the parts into my HL project and synced it with the repo. 
 
 ![Screenshot 2026-11-01 123625](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/4250ecdd144ed0e37342c4f10cf19878bc616b73c2ab0fb505e2577917ed34b1.png)
-peww! That was some work
+peww! That was some work 
 
-Thanks for reading guys !
+Thanks for reading guys ! 
 Redfish (MR holy Yapper)
 
 ### 2026-11-01: Work session
@@ -157,7 +157,7 @@ This is the final journal for peekboard for now and im happy to say that im sati
 
 TABLE OF CONTENTS
 
-- Footprints and pre-checking
+- Footprints and pre-checking 
 - dimension and firmware fetching for the TFT screen
 - complete routing of the PCB
 - error solving
