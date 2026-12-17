@@ -25,6 +25,34 @@ More detailed description coming soon. For now refer to the images and the #What
 -menus
 -settings
 
+# Use of Parts 
+
+BRain: 
+MCU - ESP32-S3-WROOM-1-N16R8
+The ESP was used because of its DRAM that is much needed for the display. It has also the ability of wifi, which was part of the feature list as well.
+Furthermore the usb c port is freely movable since its not on the ESP. 
+
+CONTROLLS 
+The Buttons are just basic buttons that I had laying around, same for the potentiometer.
+
+PASSIVES
+The passives perform various tasks. Some make some hardware configs for the ESP and others are for safety.
+
+SAFETY
+ESD and Fuse are for safety reasons as well.
+
+PINS
+The Display was just the easiest way to do incorporate the display as it comes with male headers pre-installed.
+
+LDO
+Because the ESP only runs on 3.3V, there is an LDO that lowers the current from the USB. Normally this wouldnt be a problem but since the USB is external there is no onboard LDO.
+
+P-MOSFET
+The P-Mosfet acts as a pwm dimmer.
+
+SHIFTER
+The LED shifter is to higher the current to 3.5 (5V) signal for the LEDs
+
 # Motivation
 
 There was no deeper motivation than to differentiate my skills more and test some new components. Half life gave the display topic and I went with it happily.
