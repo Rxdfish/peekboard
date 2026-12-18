@@ -174,27 +174,28 @@ PEEKBOARD – bill of materials
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |---|:---:|---|---:|---:|---|
 | 4" ST7796S SPI TFT 480×320 | 1 | EQV Official Store | $20.93 | $20.93 | [AliExpress](https://de.aliexpress.com/item/1005007609041421.html) |
+| ESP32-S3-WROOM-1-N16R8 | 1 | DigiKey | $6.67 | $6.67 | [DigiKey](https://www.digikey.de/de/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642) |
 | USBLC6-2SC6 | 1 | Shop Hui Li Long Store | $1.72 | $1.72 | [AliExpress](https://de.aliexpress.com/item/1005007348100430.html) |
 | AP2112K-3.3TRG1 | 1 | IC chip Store | $2.36 | $2.36 | [AliExpress](https://de.aliexpress.com/item/1005005807114594.html) |
 | AO3401A | 1 | Supermarket of electronic | $2.09 | $2.09 | [AliExpress](https://de.aliexpress.com/item/1005006220143887.html) |
+| 74AHCT1G125 (SOT-23-5) | 1 | DigiKey | $3.00 | $3.00 | [DigiKey](https://www.digikey.de/de/products/detail/texas-instruments/SN74AHCT1G125DBVR/376028) |
 | EC11 rotary encoder with switch | 1 | DQLZV Official Store | $1.27 | $1.27 | [AliExpress](https://de.aliexpress.com/item/1005007644083514.html) |
 | 1206 PTC resettable fuse 0.75 A | 1 | IBUW Electronic Store | $1.93 | $1.93 | [AliExpress](https://de.aliexpress.com/item/1005005750933997.html) |
-| 74AHCT1G125 (SOT-23-5) | 1 | DigiKey | $3.00 | $3.00 | [DigiKey](https://www.digikey.de/de/products/detail/texas-instruments/SN74AHCT1G125DBVR/376028) |
-| ESP32-S3-WROOM-1-N16R8 | 1 | DigiKey | $1.00 | $1.00 | [DigiKey](https://www.digikey.de/de/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642) |
-| USB-C receptacle USB 2.0 16P | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| Capacitor 1 µF | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| Capacitor 10 µF | 7 | JLCPCB assembly | $1.00 | $9.00 | – |
-| Capacitor 10 nF | 2 | JLCPCB assembly | $1.00 | $9.00 | – |
-| Capacitor 100 nF | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
-| Resistor 10 kΩ | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
-| Resistor 5.1 kΩ | 2 | JLCPCB assembly | $1.00 | $2.00 | – |
-| Resistor 100 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| Resistor 33 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| Resistor 330 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| SK6812 MINI-E | 2 | Own stock | $1.00 | $2.00 | – |
-| THT tactile switch 6×6 mm | 5 | Own stock | $1.00 | $5.00 | – |
-| PCB + assembly | 1 | JLCPCB | $15.00 | $15.00 | – |
+| USB-C receptacle HRO TYPE-C-31-M-12 | 1 | LCSC (JLCPCB assembly) | $0.87 | $0.87 | [LCSC](https://www.lcsc.com/product-detail/C165948.html) |
+| SK6812 MINI-E | 2 | DigiKey (own stock) | $2.95 | $5.90 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512) |
+| THT tactile switch 6×6 mm | 5 | DigiKey (own stock) | $0.10 | $0.50 | [DigiKey](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/TS02-66-60-BK-260-SCR-D/15634288) |
+| Capacitor 1 µF (0805) | 1 | DigiKey (JLCPCB assembly) | $0.38 | $0.38 | [DigiKey](https://www.digikey.de/de/products/detail/murata-electronics/GRM21BC72A105KE01L/6606093) |
+| Capacitor 10 µF (0805) | 7 | DigiKey (JLCPCB assembly) | $0.27 | $1.89 | [DigiKey](https://www.digikey.de/de/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530) |
+| Capacitor 100 nF (0805) | 4 | DigiKey (JLCPCB assembly) | $0.10 | $0.40 | [DigiKey](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661) |
+| Capacitor 10 nF (0805) | 2 | DigiKey (JLCPCB assembly) | $0.11 | $0.22 | [DigiKey](https://www.digikey.de/de/products/detail/samsung-electro-mechanics/CL21B103KBANNNC/3886673) |
+| Resistor 10 kΩ (0805) | 4 | DigiKey (JLCPCB assembly) | $0.10 | $0.40 | [DigiKey](https://www.digikey.de/de/products/detail/vishay-dale/CRCW080510K0FKEA/1175751) |
+| Resistor 5.1 kΩ (0805) | 2 | DigiKey (JLCPCB assembly) | $0.10 | $0.20 | [DigiKey](https://www.digikey.de/de/products/detail/yageo/RC0805FR-075K1L/727988) |
+| Resistor 100 Ω (0805) | 1 | DigiKey (JLCPCB assembly) | $0.01 | $0.01 | [DigiKey](https://www.digikey.de/de/products/detail/yageo/RC0805FR-07100RL/727543) |
+| Resistor 33 Ω (0805) | 1 | DigiKey (JLCPCB assembly) | $0.10 | $0.10 | [DigiKey](https://www.digikey.de/de/products/detail/yageo/RC0805FR-0733RL/727862) |
+| Resistor 330 Ω (0805) | 1 | DigiKey (JLCPCB assembly) | $0.10 | $0.10 | [DigiKey](https://www.digikey.de/de/products/detail/yageo/RC0805FR-07330RL/727866) |
+| PCB + assembly | 1 | JLCPCB | $15.00 | $15.00 | [JLCPCB](https://jlcpcb.com/de) |
 | Estimated shipping | – | – | – | $3.30 | – |
+| **Total** | | | | **$69.24** | |
 | **Total** | | | | **$83.60** | |
 
 
