@@ -114,7 +114,8 @@ PEEKBOARD – bill of materials
 | ESP32-S3-WROOM-1-N16R8 | 1 | DigiKey | $1.00 | $1.00 | [DigiKey](https://www.digikey.de/de/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642) |
 | USB-C receptacle USB 2.0 16P | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
 | Capacitor 1 µF | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
-| Capacitor 10 µF | 9 | JLCPCB assembly | $1.00 | $9.00 | – |
+| Capacitor 10 µF | 7 | JLCPCB assembly | $1.00 | $9.00 | – |
+| Capacitor 10 nF | 2 | JLCPCB assembly | $1.00 | $9.00 | – |
 | Capacitor 100 nF | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
 | Resistor 10 kΩ | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
 | Resistor 5.1 kΩ | 2 | JLCPCB assembly | $1.00 | $2.00 | – |
