@@ -25,6 +25,75 @@ More detailed description coming soon. For now refer to the images and the #What
 -menus
 -settings
 
+### Controls
+```
+┌──────────────────────┬──────────────────────────────────────────────┐
+│ ENCODER              │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Turn                 │ Switch between info pages                    │
+│ Press                │ Detail view of the current page              │
+│ Long press           │ Open settings                                │
+│ Turn while pressed   │ Adjust brightness directly                   │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ BTN1 – HOME / BACK   │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Press                │ Back to the overview (dashboard)             │
+│ Long press           │ Display off / standby, press again to wake   │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ BTN2 – CAMERA        │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Press                │ Jump to camera view                          │
+│                      │ (message if no camera is connected)          │
+│                      │ In camera view → next camera                 │
+│ Long press           │ Grid view of all cameras                     │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ BTN3 – ACTION/MACRO  │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Press                │ Freely assignable in settings                │
+│ Long press           │ Freely assignable in settings                │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ STATUS LEDS          │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ LED 1 – Power        │ On / off / standby                           │
+│ LED 2 – Connection   │ Shows whether the PC is connected            │
+└──────────────────────┴──────────────────────────────────────────────┘
+```
+### Menus
+```
+┌──────────────────────┬──────────────────────────────────────────────┐
+│ MENUS                │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ 1. Dashboard / Home  │ Most important data at a glance:             │
+│                      │ CPU, GPU, temperatures, RAM,                 │
+│                      │ network, clock, notifications                │
+│ 2. PC health         │ CPU, GPU, RAM and temperatures in detail     │
+│ 3. Network           │ Upload/download speed, total data, traffic   │
+│ 4. Cameras           │ Single or grid view                          │
+│                      │ Overlay: time and camera name                │
+│ 5. Notifications     │ Discord, Slack, mail, calendar               │
+│                      │ Each with app icon, title and short text     │
+│ 6. Storage           │ Used/free space per drive                    │
+│ 7. Media             │ Current song, progress bar etc.              │
+│                      │ (details still open)                         │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ OUTSIDE THE ROTATION │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Settings             │ Encoder long press                           │
+│ Clock                │ Standby mode                                 │
+└──────────────────────┴──────────────────────────────────────────────┘
+```
+### Settings
+```
+┌──────────────────────┬──────────────────────────────────────────────┐
+│ SETTINGS             │                                              │
+├──────────────────────┼──────────────────────────────────────────────┤
+│ Display              │ Brightness, auto-dim time                    │
+│ LEDs                 │ Brightness and custom colors                 │
+│ Cameras              │ Camera selection and settings                │
+│ BTN3                 │ Assign short and long press actions          │
+│ Firmware             │ Version info / update                        │
+└──────────────────────┴──────────────────────────────────────────────┘
+```
 # Use of Parts 
 
 BRain: 
