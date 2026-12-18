@@ -98,22 +98,34 @@ There is no official firmware yet but there is some test software inside the rep
 There is no finished .ino or .py file in the repo but there are some test script in other formats for the screen. The actual finished firmware will be created in the build week.
 
 # BOM
-There are two BOM files inside the repo. One is the entire parts list with all passives and main components. Its stored in BOM2. The other is the list below or saved in [BOM.csv](BOM.csv). THis is the funded parts list for the YSWS program by hackclub. If you build the project, you will need BOM2. 
+This is the current BOM of the project. It contains every part but later will be made more coherent and user-friendly afterwards.
 
-embedded (HL): 
 PEEKBOARD – bill of materials
-!! The PCB manufacturing was excluded from the list unfortunately because of over budgeting :(
 				
-| Part | Qty | Unit-Price | total | Shop | Link |
-| --- | --- | --- | --- | --- | --- |
-| 4" st7796 SPI TFT 480x320 | 1 | $20.93 | $20.93 | AliExpress | [Link](https://de.aliexpress.com/item/1005007609041421.html?spm=a2g0o.cart.0.0.502038dawLfZEM&mp=1&gatewayAdapt=glo2deu) |
-| USBLC6-2SC6 | 1 | $1.72 | $1.72 | AliExpress | [Link](https://de.aliexpress.com/item/1005007348100430.html?spm=a2g0o.cart.0.0.502038dawLfZEM&mp=1&gatewayAdapt=glo2deu) |
-| AP1221K-3.3 TRG1 | 1 | $2.36 | $2.36 | AliExpress | [Link](https://de.aliexpress.com/item/1005005807114594.html?spm=a2g0o.cart.0.0.502038daN9aA73&mp=1&gatewayAdapt=glo2deu) |
-| AO3401A | 1 | $2.09 | $2.09 | AliExpress | [Link](https://www.aliexpress.com/item/1005006220143887.html?spm=a2g0o.cart.0.0.44c538daCDAQGZ&mp=1) |
-| Alps EC11E155244G1 | 1 | $1.27 | $1.27 | AliExpress | [Link](https://de.aliexpress.com/item/1005007644083514.html?spm=a2g0o.cart.0.0.502038daN9aA73&mp=1&gatewayAdapt=glo2deu) |
-| 1206 PTC self recovery fuse 0.75A | 1 | $1.93 | $1.93 | AliExpress | [Link](https://de.aliexpress.com/item/1005005750933997.html?spm=a2g0o.cart.0.0.44c538daCDAQGZ&mp=1&gatewayAdapt=glo2deu) |
-| (PCB manufacturing) | 5 | $8.6 | $8.6 | JLPCB | [Link](https://cart.jlcpcb.com/de/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
-| **Total** | **$28.93** | | Shipping: free | (Shipping for PCB: $8.99) | |
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|:---:|---|---:|---:|---|
+| 4" ST7796S SPI TFT 480×320 | 1 | EQV Official Store | $20.93 | $20.93 | [AliExpress](https://de.aliexpress.com/item/1005007609041421.html) |
+| USBLC6-2SC6 | 1 | Shop Hui Li Long Store | $1.72 | $1.72 | [AliExpress](https://de.aliexpress.com/item/1005007348100430.html) |
+| AP2112K-3.3TRG1 | 1 | IC chip Store | $2.36 | $2.36 | [AliExpress](https://de.aliexpress.com/item/1005005807114594.html) |
+| AO3401A | 1 | Supermarket of electronic | $2.09 | $2.09 | [AliExpress](https://de.aliexpress.com/item/1005006220143887.html) |
+| EC11 rotary encoder with switch | 1 | DQLZV Official Store | $1.27 | $1.27 | [AliExpress](https://de.aliexpress.com/item/1005007644083514.html) |
+| 1206 PTC resettable fuse 0.75 A | 1 | IBUW Electronic Store | $1.93 | $1.93 | [AliExpress](https://de.aliexpress.com/item/1005005750933997.html) |
+| 74AHCT1G125 (SOT-23-5) | 1 | DigiKey | $3.00 | $3.00 | [DigiKey](https://www.digikey.de/de/products/detail/texas-instruments/SN74AHCT1G125DBVR/376028) |
+| ESP32-S3-WROOM-1-N16R8 | 1 | DigiKey | $1.00 | $1.00 | [DigiKey](https://www.digikey.de/de/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642) |
+| USB-C receptacle USB 2.0 16P | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
+| Capacitor 1 µF | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
+| Capacitor 10 µF | 9 | JLCPCB assembly | $1.00 | $9.00 | – |
+| Capacitor 100 nF | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
+| Resistor 10 kΩ | 4 | JLCPCB assembly | $1.00 | $4.00 | – |
+| Resistor 5.1 kΩ | 2 | JLCPCB assembly | $1.00 | $2.00 | – |
+| Resistor 100 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
+| Resistor 33 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
+| Resistor 330 Ω | 1 | JLCPCB assembly | $1.00 | $1.00 | – |
+| SK6812 MINI-E | 2 | Own stock | $1.00 | $2.00 | – |
+| THT tactile switch 6×6 mm | 5 | Own stock | $1.00 | $5.00 | – |
+| PCB + assembly | 1 | JLCPCB | $15.00 | $15.00 | – |
+| Estimated shipping | – | – | – | $3.30 | – |
+| **Total** | | | | **$83.60** | |
 
 
 
