@@ -14,7 +14,7 @@ USB_C_Receptacle_USB2.0_16P,1,Digikey [JLCPCB assembly (included in PCB order)],
 10k,4,Digikey [JLCPCB assembly (included in PCB order)],$0.10,$0.40,https://www.digikey.com/en/products/detail/vishay-dale/CRCW040210K0FKED/1178121?s=N4IgTCBcDaIIwAYDWIC6BfIA
 5.1k,2,Digikey [JLCPCB assembly (included in PCB order)],$0.10,$0.20,https://www.digikey.com/en/products/detail/yageo/RC0402FR-075K1L/726624?s=N4IgTCBcDaIKwDoCMBrEBdAvkA
 100 O,1,Digikey [JLCPCB assembly (included in PCB order)],$0.10,$0.10,https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BIAuqQA4AuUIAKoA7AJa8GmALKFs%2BAK4AnQiAC%2Bq0jCo16zFp1VA
-33 O,1,JLCPCB assembly (included in PCB order),$1.00,$1.00,
+33 O,1,Digikey [JLCPCB assembly (included in PCB order)],$0.10,$0.10,https://www.digikey.com/en/products/detail/yageo/RC0201FR-0733RL/1948893?s=N4IgTCBcDaIMxwAQHkAWBbEBdAvkA
 330 O,1,JLCPCB assembly (included in PCB order),$1.00,$1.00,
 THT Switch 6mm,5,i got this at home,$1.00,$5.00,
 ESP32-S3-WROOM-1,1,Digikey,$1.00,$1.00,https://www.digikey.de/de/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642
